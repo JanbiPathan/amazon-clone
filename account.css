@@ -13,8 +13,15 @@ body {
     padding: 10px 20px;
 }
 
-.header-bar .logo img {
-    height: 30px;
+.header-bar .brand-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.header-bar .brand-logo span {
+    color: #ff9900;
 }
 
 /* Container */

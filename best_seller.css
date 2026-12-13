@@ -19,14 +19,14 @@
     justify-content: space-between;
 }
 
-.logo a {
+.brand-logo {
     color: white;
     text-decoration: none;
     font-size: 1.5em;
     font-weight: bold;
 }
 
-.logo span {
+.brand-logo span {
     color: #ff9900;
 }
 

@@ -9,7 +9,7 @@ body {
     background-color: #f0f0f0;
 }
 
-.amazon-header {
+.site-header {
     background-color: #232F3E;
     padding: 10px 20px;
     color: white;
@@ -80,10 +80,7 @@ label {
     color: #333;
 }
 
-input[type="text"],
-input[type="email"],
-input[type="password"],
-input[type="file"] {
+input[type="text"] {
     padding: 10px;
     border: 1px solid #ddd;
     border-radius: 4px;
@@ -94,10 +91,7 @@ input[type="file"] {
     padding: 5px;
 }
 
-input[type="text"]:focus,
-input[type="email"]:focus,
-input[type="password"]:focus,
-input[type="file"]:focus {
+input[type="text"]:focus {
     outline: none;
     border-color: #febd69;
     box-shadow: 0 0 5px rgba(255, 153, 0, 0.5);
@@ -149,9 +143,14 @@ input[type="file"]:focus {
     color: white;
     margin-left: 20px;
 }
-.logo {
+.brand-logo {
     font-size: 24px;
     font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.brand-logo span {
     color: #ff9900;
 }
 .search-button {

@@ -1,6 +1,6 @@
-# Amazon Clone
+# ShopSphere — E-Commerce Storefront UI Demo
 
-A responsive Amazon-inspired e-commerce storefront demo built using HTML5, CSS3, and Vanilla JavaScript. This project recreates the Amazon homepage and includes interconnected shopping, account, order, and informational pages.
+A responsive multi-page e-commerce storefront portfolio project built using HTML5, CSS3, and Vanilla JavaScript (`localStorage`). Rebranded as **ShopSphere** for clean educational demonstration.
 
 ## 🚀 Features
 
@@ -9,8 +9,8 @@ A responsive Amazon-inspired e-commerce storefront demo built using HTML5, CSS3,
 - Interactive shopping cart (`cart.html`) with live quantity, subtotal updates, item removal, and demo checkout
 - Best Sellers (`best_seller.html`) with Add to Cart support persisted via `localStorage`
 - Product categories (`category.html`) and sample order tracking (`order.html`)
-- Demo Sign-In (`sign_in.html`), Account Creation (`account.html`), and Customer Support (`contact.html`)
-- Informational pages for About (`about.html`), Amazon Prime (`amazon_prime.html`), AWS (`web_services.html`), and Innovations (`innovations.html`)
+- Display-name UI preview (`sign_in.html`, `account.html`) and feedback UI (`contact.html`) with zero credential or password collection
+- Informational showcase pages (`about.html`, `sphere_plus.html`, `web_services.html`, `innovations.html`)
 
 ## 🛠️ Technologies Used
 
@@ -27,7 +27,7 @@ amazon-clone/
 ├── script.js
 ├── about.html / about.css
 ├── account.html / account.css
-├── amazon_prime.html
+├── sphere_plus.html
 ├── best_seller.html / best_seller.css
 ├── cart.html / cart.css
 ├── category.html / category.css

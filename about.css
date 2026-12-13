@@ -22,8 +22,16 @@ header {
     align-items: center;
 }
 
-.logo img {
-    width: 150px;
+.logo a, .brand-logo {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 0 20px;
+}
+
+.brand-logo span {
+    color: #FF9900;
 }
 
 nav ul {

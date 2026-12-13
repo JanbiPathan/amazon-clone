@@ -1,6 +1,6 @@
 (() => {
-  const CART_KEY = "amazon_clone_cart";
-  const USER_KEY = "amazon_clone_user";
+  const CART_KEY = "shopsphere_cart";
+  const USER_KEY = "shopsphere_user";
 
   const DEFAULT_CART = [
     { name: "Diamond Jewelry Set", price: 25.99, qty: 1, image: "image/womenj.jpg" },
@@ -81,7 +81,7 @@
         if (!card) return;
         const name = card.dataset.name;
         const price = parseFloat(card.dataset.price || "0");
-        const image = card.dataset.image || "image/logo1.jpg";
+        const image = card.dataset.image || "image/home-decor.jpg";
 
         const cart = getCart();
         const existing = cart.find(item => item.name === name);
@@ -192,7 +192,7 @@
         saveCart([]);
         renderCart();
         if (checkoutMsg) {
-          checkoutMsg.textContent = "Demo order placed! Redirecting to Orders...";
+          checkoutMsg.textContent = "Demo checkout complete! Redirecting to sample orders...";
           checkoutMsg.style.display = "block";
         }
         setTimeout(() => { window.location.href = "order.html"; }, 900);
@@ -205,9 +205,8 @@
     if (signInForm) {
       signInForm.addEventListener("submit", (e) => {
         e.preventDefault();
-        const emailVal = (document.getElementById("email")?.value || "").trim();
-        const displayName = emailVal.includes("@") ? emailVal.split("@")[0] : (emailVal || "User");
-        localStorage.setItem(USER_KEY, displayName);
+        const nameVal = (document.getElementById("demoName")?.value || "").trim();
+        localStorage.setItem(USER_KEY, nameVal || "Guest");
         window.location.href = "index.html";
       });
     }
@@ -217,18 +216,7 @@
       createAccountForm.addEventListener("submit", (e) => {
         e.preventDefault();
         const name = (document.getElementById("name")?.value || "").trim();
-        const pw1 = document.getElementById("password")?.value || "";
-        const pw2 = document.getElementById("password-check")?.value || "";
-        const msg = document.getElementById("accountMsg");
-
-        if (pw1 !== pw2) {
-          if (msg) {
-            msg.textContent = "Passwords do not match.";
-            msg.style.display = "block";
-          }
-          return;
-        }
-        localStorage.setItem(USER_KEY, name || "User");
+        localStorage.setItem(USER_KEY, name || "Guest");
         window.location.href = "index.html";
       });
     }
@@ -239,7 +227,7 @@
         e.preventDefault();
         const msg = document.getElementById("contactMsg");
         if (msg) {
-          msg.textContent = "Demo request submitted! Our support team will follow up.";
+          msg.textContent = "Demo feedback submitted! (No data was sent to a server.)";
           msg.style.display = "block";
         }
         contactForm.reset();

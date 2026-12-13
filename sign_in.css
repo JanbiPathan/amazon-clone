@@ -64,8 +64,7 @@ label {
     font-size: 18px;
 }
 
-input[type="text"],
-input[type="password"] {
+input[type="text"] {
     border: none;
     outline: none;
     font-size: 14px;
@@ -138,9 +137,14 @@ input[type="password"] {
     padding: 10px 20px;
 }
 
-.logo {
+.brand-logo {
     font-size: 24px;
     font-weight: bold;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.brand-logo span {
     color: #ff9900;
 }
 

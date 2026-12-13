@@ -431,6 +431,30 @@ nav .logo img {
   font-size: 18px;
 }
 
+.demo-banner {
+  background: #232f3e;
+  color: #febd69;
+  text-align: center;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-bottom: 1px solid #3a4553;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  padding: 6px 10px;
+}
+
+.brand-logo span {
+  color: #febd69;
+}
+
 /* HERO PAGE */
 .heroPage {
   height: 62vh;
