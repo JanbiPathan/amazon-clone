@@ -19,10 +19,6 @@ html {
   height: 100%;
   width: 100%;
   background-color: var(--main-background);
-  background-image: url('image/PC_Hero_2x-toys_1._CB582765723_.jpg');
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  background-size: 100% 100%;
 } 
 
 .container {
@@ -437,71 +433,73 @@ nav .logo img {
 
 /* HERO PAGE */
 .heroPage {
-  height: 100vh;
-  background: url("main-assets/Hero-Image.jpg");
+  height: 62vh;
+  min-height: 360px;
+  background: url("image/PC_Hero_2x-toys_1._CB582765723_.jpg");
   background-size: cover;
-  background-position: top;
+  background-position: top center;
   display: flex;
   align-items: end;
 }
 
 @media screen and (max-width: 800px) {
   .heroPage {
-    height: 80vh;
+    height: 45vh;
+    min-height: 240px;
   }
 }
 
 .linearShade {
-  height: 47vh;
+  height: 24vh;
   width: 100%;
   background: linear-gradient(transparent, #e3e6e6);
 }
 
 /* CARDS AND PRODUCTS */
 .cards {
-  padding: 0vh 4vh;
+  padding: 0 4vh 30px;
   position: relative;
-  bottom: 55vh;
+  margin-top: -18vh;
   gap: 18px;
-  height: 560px;
+  height: auto;
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-columns: repeat(4, 1fr);
 }
 
 @media screen and (min-width: 1750px) {
   .cards {
-    margin: auto;
+    margin-left: auto;
+    margin-right: auto;
     max-width: 1700px;
   }
 }
 
 @media screen and (min-width: 1500px) {
-  .cards :nth-child(9) {
+  .cards > .card:nth-child(9) {
     display: none;
   }
 }
 
 @media screen and (max-width: 1500px) {
   .cards {
-    height: 1105px;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
 @media screen and (min-width: 1350px) and (max-width: 1500px) {
   .cards {
     max-width: 1350px;
-    margin: auto;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
 @media screen and (max-width: 1150px) {
   .cards {
-    height: 1545px;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
-  .cards :nth-child(9) {
+  .cards > .card:nth-child(9) {
     display: none;
   }
 }
@@ -509,26 +507,21 @@ nav .logo img {
 @media screen and (min-width: 900px) and (max-width: 1150px) {
   .cards {
     max-width: 900px;
-    margin: auto;
+    margin-left: auto;
+    margin-right: auto;
   }
 }
 
 @media screen and (max-width: 650px) {
   .cards {
     grid-template-columns: 1fr;
-    height: 4104px;
-  }
-}
-
-@media screen and (max-width: 530px) {
-  .cards {
-    height: 3345px;
+    margin-top: -8vh;
   }
 }
 
 .card {
-  padding: 20px;
-  height: 460px;
+  padding: 20px 20px 48px;
+  min-height: 420px;
   background-color: #fff;
   position: relative;
   display: flex;
@@ -537,15 +530,8 @@ nav .logo img {
 
 @media screen and (max-width: 650px) {
   .card {
-    padding: 10px 30px;
-    height: 70vh;
-  }
-}
-
-@media screen and (max-width: 530px) {
-  .card {
-    padding: 10px 30px;
-    height: 60vh;
+    padding: 16px 24px 48px;
+    min-height: 360px;
   }
 }
 
@@ -630,17 +616,35 @@ nav .logo img {
   font-size: 15px;
 }
 
-.newcustomer button {
+.newcustomer .signin-cta {
+  display: inline-block;
   font-weight: 600;
   font-size: 12px;
   padding: 6px 126px;
   border: 0.3vh solid #b99401;
   border-radius: 1vh;
   background: linear-gradient(#ffe39f 20%, #fec52e);
+  color: #111;
+  text-decoration: none;
 }
 
-.newcustomer button:hover {
+.newcustomer .signin-cta:hover {
   cursor: pointer;
+}
+
+.quickLink ul li {
+  list-style: none;
+}
+
+.quickLink ul li a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.sh-part-1 ul li a,
+.sh-part-m ul li a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .newcustomer p {

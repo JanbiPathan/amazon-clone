@@ -39,12 +39,12 @@ header .logo img {
 }
 
 /* Form styling */
-.form {
+form {
     display: flex;
     flex-direction: column;
 }
 
-.label {
+label {
     font-size: 14px;
     margin-bottom: 5px;
 }
@@ -64,8 +64,8 @@ header .logo img {
     font-size: 18px;
 }
 
-.input[type="text"],
-.input[type="password"] {
+input[type="text"],
+input[type="password"] {
     border: none;
     outline: none;
     font-size: 14px;
@@ -74,7 +74,7 @@ header .logo img {
 
 .submit-btn {
     background-color: #febd69;
-    color: white;
+    color: #111;
     padding: 10px;
     border: none;
     border-radius: 4px;
@@ -82,10 +82,11 @@ header .logo img {
     margin-top: 20px;
     font-size: 16px;
     display: inline-block;
-    
+    text-align: center;
+    text-decoration: none;
 }
 
-.button:hover {
+.submit-btn:hover {
     background-color: #e6b339;
 }
 

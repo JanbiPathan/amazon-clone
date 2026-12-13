@@ -1,46 +1,47 @@
 # Amazon Clone
 
-A responsive Amazon-inspired e-commerce website built using HTML and CSS. This project recreates the Amazon homepage with a modern user interface and multiple navigation pages to demonstrate front-end web development skills.
+A responsive Amazon-inspired e-commerce storefront demo built using HTML5, CSS3, and Vanilla JavaScript. This project recreates the Amazon homepage and includes interconnected shopping, account, order, and informational pages.
 
 ## 🚀 Features
 
-- Responsive homepage layout
-- Navigation bar with search functionality
-- Product categories
-- Account page
-- Cart page
-- Order page
-- Contact page
-- Clean and user-friendly interface
-- Multiple interconnected web pages
+- Responsive storefront layout (`index.html`)
+- Live client-side product search across storefront cards, best sellers, and categories
+- Interactive shopping cart (`cart.html`) with live quantity, subtotal updates, item removal, and demo checkout
+- Best Sellers (`best_seller.html`) with Add to Cart support persisted via `localStorage`
+- Product categories (`category.html`) and sample order tracking (`order.html`)
+- Demo Sign-In (`sign_in.html`), Account Creation (`account.html`), and Customer Support (`contact.html`)
+- Informational pages for About (`about.html`), Amazon Prime (`amazon_prime.html`), AWS (`web_services.html`), and Innovations (`innovations.html`)
 
 ## 🛠️ Technologies Used
 
 - HTML5
 - CSS3
+- Vanilla JavaScript (`script.js` + `localStorage`)
 
 ## 📂 Project Structure
 
-```
+```text
 amazon-clone/
-│── index.html
-│── style.css
-│── about.html
-│── account.html
-│── cart.html
-│── contact.html
-│── order.html
-│── sign_in.html
-│── image/
+├── index.html
+├── style.css
+├── script.js
+├── about.html / about.css
+├── account.html / account.css
+├── amazon_prime.html
+├── best_seller.html / best_seller.css
+├── cart.html / cart.css
+├── category.html / category.css
+├── contact.html / contact.css
+├── innovations.html
+├── order.html / order.css
+├── sign_in.html / sign_in.css
+├── web_services.html
+└── image/
 ```
 
 ## 🌐 Live Demo
 
 https://janbipathan.github.io/amazon-clone/
-
-## 📸 Screenshot
-
-> Add a screenshot of your homepage here after deployment.
 
 ## 👩‍💻 Author
 

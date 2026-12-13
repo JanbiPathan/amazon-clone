@@ -3,55 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon Clone — Demo</title>
+    <title>Amazon Clone — Customer Support</title>
     <link rel="stylesheet" href="contact.css">
 </head>
 <body>
-
-   
     <!-- Header Section -->
     <header>
         <div class="top-bar">
-            <img src="image/logo1.jpg" alt="main-logo">
-            <input type="text" placeholder="Search Amazon.in" class="search-bar">
-            <button class="search-button">Search</button>
-            <a href="index.html" class="nav-link">home</a>
+            <a href="index.html"><img src="image/logo1.jpg" alt="main-logo" style="height:40px;"></a>
+            <input type="text" id="pageSearchInput" placeholder="Search Amazon.in" class="search-bar">
+            <button type="button" id="pageSearchBtn" class="search-button">Search</button>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="order.html" class="nav-link">Orders</a>
+            <a href="cart.html" class="nav-link">Cart</a>
         </div>
-</header>
+    </header>
 
-
-    <!-- Registration Form -->
+    <!-- Contact / Registration Demo Form -->
     <div class="container">
         <div class="form-header">
-            <h2>Create Account</h2>
+            <h2>Customer Support &amp; Demo Account</h2>
         </div>
-        
-        <form action="#" method="POST" enctype="multipart/form-data" class="registration-form">
-            <!-- Full Name -->
+
+        <form id="contactForm" class="registration-form">
             <label for="name">Your Name</label>
             <input type="text" id="name" name="name" placeholder="First and last name" required>
 
-            <!-- Email -->
             <label for="email">Email</label>
             <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
-            <!-- Password -->
-            <label for="password">Password</label>
-            <input type="password" id="password" name="password" placeholder="At least 6 characters" minlength="6" required>
+            <label for="message">How can we help?</label>
+            <input type="text" id="message" name="message" placeholder="Order inquiry or feedback" required>
 
-            <!-- Profile Image -->
-            <label for="profile-img">Profile Image</label>
+            <label for="profile-img">Attachment (optional)</label>
             <input type="file" id="profile-img" name="profile-img" accept="image/*">
 
-            <!-- Submit Button -->
-            
-	    <a href="C:\Users\BVOC\Desktop\janbi\project2index.html"  class="submit-btn">Create your Amazon account</a>
+            <p id="contactMsg" style="color:#007600; margin-top:10px; display:none;"></p>
+            <button type="submit" class="submit-btn" style="color:#111; font-weight:bold;">Submit Request</button>
         </form>
 
         <p class="terms">
-            By creating an account, you agree to Amazon's <a href="#">Conditions of Use</a> and <a href="#">Privacy Notice</a>.
+            Demo form only &mdash; no data is sent to a server. By submitting, you agree to the demo <a href="#">Conditions of Use</a> and <a href="#">Privacy Notice</a>.
         </p>
     </div>
-
+    <script src="script.js"></script>
 </body>
 </html>

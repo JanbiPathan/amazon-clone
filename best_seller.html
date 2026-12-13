@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amazon Clone — Demo</title>
+    <title>Amazon Clone — Best Sellers</title>
     <link rel="stylesheet" href="best_seller.css">
 </head>
 <body>
@@ -11,15 +11,17 @@
     <header class="header">
         <div class="header-container">
             <div class="logo">
-                <img src="image/logo1.jpg" alt="main-logo">
+                <a href="index.html"><img src="image/logo1.jpg" alt="main-logo" style="height:40px;"></a>
             </div>
             <div class="search-bar">
-                <input type="text" placeholder="Search for products...">
-                <button>Search</button>
+                <input type="text" id="pageSearchInput" placeholder="Search for products...">
+                <button type="button" id="pageSearchBtn">Search</button>
             </div>
             <div class="nav-links">
-                <a href="index.html">home</a>
-                <a href="cart.html">Cart</a>
+                <a href="index.html">Home</a>
+                <a href="category.html">Categories</a>
+                <a href="order.html">Orders</a>
+                <a href="cart.html">Cart (<span id="navCartCount">2</span>)</a>
             </div>
         </div>
     </header>
@@ -32,32 +34,32 @@
     <section class="products">
         <h2>Top Picks for You</h2>
         <div class="product-grid">
-            <div class="product-card">
-                <img src="image/home-decor.jpg" alt="Product 1">
-                <h3>Product Name 1</h3>
+            <div class="product-card" data-name="Home Decor Accent Lamp" data-price="25.00" data-image="image/home-decor.jpg">
+                <img src="image/home-decor.jpg" alt="Home Decor Accent Lamp">
+                <h3>Home Decor Accent Lamp</h3>
                 <p>$25.00</p>
-                <button>View Details</button>
+                <button type="button" class="add-to-cart-btn">Add to Cart</button>
             </div>
-            <div class="product-card">
-                <img src="image/womenc.jpg" alt="Product 2">
-                <h3>Product Name 2</h3>
+            <div class="product-card" data-name="Women's Casual Top" data-price="30.00" data-image="image/womenc.jpg">
+                <img src="image/womenc.jpg" alt="Women's Casual Top">
+                <h3>Women's Casual Top</h3>
                 <p>$30.00</p>
-                <button>View Details</button>
+                <button type="button" class="add-to-cart-btn">Add to Cart</button>
             </div>
-            <div class="product-card">
-                <img src="image/toyc.jpg" alt="Product 3">
-                <h3>Product Name 3</h3>
+            <div class="product-card" data-name="Classic Toy Play Set" data-price="40.00" data-image="image/toyc.jpg">
+                <img src="image/toyc.jpg" alt="Classic Toy Play Set">
+                <h3>Classic Toy Play Set</h3>
                 <p>$40.00</p>
-                <button>View Details</button>
+                <button type="button" class="add-to-cart-btn">Add to Cart</button>
             </div>
-            <div class="product-card">
-                <img src="image/home storage.jpg" alt="Product 4">
-                <h3>Product Name 4</h3>
+            <div class="product-card" data-name="Home Storage Organizer" data-price="50.00" data-image="image/home storage.jpg">
+                <img src="image/home storage.jpg" alt="Home Storage Organizer">
+                <h3>Home Storage Organizer</h3>
                 <p>$50.00</p>
-                <button>View Details</button>
+                <button type="button" class="add-to-cart-btn">Add to Cart</button>
             </div>
         </div>
     </section>
+    <script src="script.js"></script>
 </body>
 </html>
-
