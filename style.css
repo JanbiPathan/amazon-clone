@@ -459,17 +459,59 @@ nav .logo img {
 .heroPage {
   height: 62vh;
   min-height: 360px;
-  background: url("image/PC_Hero_2x-toys_1._CB582765723_.jpg");
-  background-size: cover;
-  background-position: top center;
+  background: linear-gradient(135deg, #16222a 0%, #2b4c5e 55%, #3a6073 100%);
   display: flex;
-  align-items: end;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content {
+  padding: 52px 24px 0;
+  color: #ffffff;
+  max-width: 780px;
+}
+
+.hero-content h1 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hero-content h1 span {
+  color: #febd69;
+}
+
+.hero-content p {
+  font-size: clamp(14px, 1.6vw, 18px);
+  color: #dce6ec;
+  margin-bottom: 18px;
+}
+
+.hero-cta {
+  display: inline-block;
+  padding: 10px 22px;
+  background: #febd69;
+  color: #111111;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.hero-cta:hover {
+  background: #f3a847;
 }
 
 @media screen and (max-width: 800px) {
   .heroPage {
     height: 45vh;
-    min-height: 240px;
+    min-height: 260px;
+  }
+  .hero-content {
+    padding-top: 28px;
   }
 }
 
