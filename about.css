@@ -10,13 +10,16 @@ body {
     line-height: 1.6;
     background-color: #f4f4f4;
     color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* Header */
 header {
     background-color: #232F3E;
     color: white;
-    padding: 10px 0;
+    padding: 12px 24px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -27,7 +30,6 @@ header {
     text-decoration: none;
     font-size: 24px;
     font-weight: bold;
-    padding: 0 20px;
 }
 
 .brand-logo span {
@@ -55,30 +57,36 @@ nav ul li a:hover {
 
 /* Main Section */
 main {
-    padding: 20px;
+    flex: 1;
+    width: calc(100% - 40px);
+    padding: 24px;
     background-color: white;
     margin: 20px auto;
     max-width: 1200px;
 }
 
-.about-us h1, .milestones h2, .features h2 {
+main h1, main h2, .features h2 {
     color: #FF9900;
+    margin-top: 12px;
+    margin-bottom: 8px;
 }
 
-.about-us p, .milestones ul {
-    font-size: 18px;
+main p, main ul {
+    font-size: 17px;
     line-height: 1.8;
 }
 
-.milestones ul {
+main ul {
     list-style: square;
-    margin-left: 20px;
+    margin-left: 22px;
 }
 
 /* Feature Cards */
 .feature-cards {
     display: flex;
     justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
     margin-top: 20px;
 }
 
@@ -87,7 +95,7 @@ main {
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
-    flex-basis: 30%;
+    flex: 1 1 260px;
 }
 
 .card h3 {
@@ -101,9 +109,10 @@ main {
 
 /* Footer */
 footer {
+    margin-top: auto;
     background-color: #232F3E;
     color: white;
-    padding: 20px 0;
+    padding: 20px 24px;
     text-align: center;
 }
 
